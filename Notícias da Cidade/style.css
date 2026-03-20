@@ -1,0 +1,223 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Helvetica, sans-serif;
+    background: #fff url(imagens/fundo.png) repeat-x;
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+h2{
+    color: white;
+    background: #294C71;
+    padding: 5px;
+    font-size: 1.1em;
+}
+a{
+    text-decoration: none;
+    padding: 5px;
+}
+
+img{
+    padding: 10px 0;
+}
+
+label{
+    display: block;
+    cursor: pointer;
+}
+
+input{
+    padding: 5px;
+    width: 125px;
+    font-size: 0.9em;
+    background-color: #fff;
+}
+
+input.submit{
+    width: 80px;
+    color: white;
+    background-color: #b10333;
+    border: 2px solid #870529;
+    margin-top:5px ;
+}
+
+.featured h3{
+    text-transform: uppercase;
+    display: inline;
+    padding: 3px;
+    font-size: 0.8em;
+    color: white;
+    background-color: #b10333;
+
+}
+
+#container {
+    width: 750px;
+    margin: 0 auto;
+}
+
+#top{
+    height: 150px;
+    background: url(imagens/detalhe-topo.png) no-repeat right top;
+    padding: 15px;
+}
+
+#logo{
+    width: 152px;
+    height: 66px;
+    text-indent: -3000px;
+    background: url(imagens/logo.png) center;
+}
+
+#top ul{
+    margin-top: 30px;
+
+}
+
+#nav li{
+    background: #b10333;
+    float: left;
+}
+
+#top ul  a{
+    font-size: 0.9em;
+    display: block;
+    padding: 0.5em 1.5em;
+    line-height: 2.1em;
+    color:white;
+    text-decoration: none;
+    background: url(imagens/divisor.png) no-repeat left center;
+}
+
+#top ul .first a{
+    background: none;
+}
+
+#top ul li a:hover{
+    background-color: white;
+    color: #b10333;
+}
+
+body.home #nav a#home,
+body.brasil #nav a#brasil,
+body.internacional #nav a#internacional,
+body.foto #nav a#foto {
+    background-color: white;
+    color: #b10333;
+    cursor: grabbing;
+}
+
+#content{
+    margin-top: 60px;
+}
+
+#three-cols .content-center{
+    float: left;
+    width: 270px;
+    margin: 0 0 20px 195px;
+}
+
+#two-cols .content-center{
+    float: left;
+    width: 555;
+    margin: 0 0 20px 195px;
+}
+
+#one-col .content-center{
+    width: 750px;
+    margin: 0 0 20px 0px;
+}
+
+
+.content-right{
+    float: left;
+    width:270px;
+    margin: 15px;
+    margin: 0 0 20px 15px;
+}
+
+.content-left{
+    float: left;
+    width: 180px;
+    margin: 0 0 20px -750px;
+}
+
+.box{
+    margin: 10px 0;
+    padding: 5px;
+    background: #f3f3f3 url(imagens/fundo-caixa.png);
+}
+
+.link{
+    background: #fff;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.content-left a{
+    display: block;
+    color: black;
+    text-decoration: none;
+    font-size: 0.9em;
+    padding: 3px;
+    line-height: 30px;
+    
+}
+.content-left a:hover{
+    background: #f9f9f9 url(imagens/marcador.png) no-repeat left center;
+    padding-left: 20px;
+    color: #b10333;
+}
+
+#news li{
+    padding: 2px;
+    border-bottom: 1px solid #ccc;
+    height: 62px;
+}
+
+#news li a{
+    text-decoration: none;
+}
+
+#news li a h3 {
+    font-size: 0.8em;
+    padding-left: 0px;
+}
+
+
+#news li a img {
+    float: left;
+    padding: 0;
+    margin: 5px;
+}
+
+#news li a p {
+    font-size:0.6em ;
+}
+
+#news li:hover{
+    background: #eee;
+    cursor: pointer;
+}
+
+
+
+#container-footer{
+    clear: both;
+    padding: 20px;
+    background: #294C71;
+}
+
+#footer{
+    margin: 0 auto;
+    color: #fff;
+    text-align: center;
+}
